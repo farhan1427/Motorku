@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MotorKu - Sistem Pakar Kerusakan Sepeda Motor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <strong>MotorKu</strong>
+  <div><a href="#cara">Cara kerja</a><a href="#diagnosis">Diagnosis</a><a href="#riwayat-bagian">Riwayat</a><a href="#basis-bagian">Basis pengetahuan</a><a href="#tentang">Tentang</a></div>
+</nav>
+<header class="hero">
+  <h1>Motor bermasalah? Cek dulu di sini.</h1>
+  <p>Sistem pakar yang memperkirakan kerusakan sepeda motor dari gejala yang kamu rasakan, memakai metode Certainty Factor.</p>
+  <a class="tombol" href="#diagnosis">Mulai diagnosis</a>
+</header>
+<main>
+  <section id="cara">
+    <h2>Cara kerja</h2>
+    <div class="baris">
+      <div class="kartu"><h3>1. Pilih gejala</h3><p>Tentukan seberapa yakin kamu mengalami tiap gejala.</p></div>
+      <div class="kartu"><h3>2. Sistem menghitung</h3><p>Nilai keyakinanmu dikalikan nilai pakar, lalu digabungkan.</p></div>
+      <div class="kartu"><h3>3. Lihat hasil</h3><p>Dapatkan perkiraan kerusakan, penyebab, dan saran perbaikan.</p></div>
+    </div>
+  </section>
+  <section id="diagnosis">
+    <h2>Diagnosis</h2>
+    <div class="kartu"><div id="daftar"></div>
+      <button id="proses" class="tombol">Diagnosis sekarang</button></div>
+  </section>
+  <section id="hasil" hidden>
+    <h2>Hasil diagnosis</h2>
+    <div id="keluaran"></div>
+    <button id="ulang" class="tombol sekunder">Ulangi</button>
+    <button id="cetak" class="tombol sekunder">Cetak hasil</button>
+  </section>
+  <section id="riwayat-bagian">
+    <h2>Riwayat diagnosis</h2>
+    <div class="kartu"><ul id="riwayat"></ul><button id="hapus" class="tombol sekunder">Hapus riwayat</button>
+    <p><small>Riwayat hanya tersimpan di browser ini.</small></p></div>
+  </section>
+  <section id="basis-bagian">
+    <h2>Basis pengetahuan</h2>
+    <div class="kartu geser"><table><tr><th>Kerusakan</th><th>Gejala (nilai pakar)</th></tr><tbody id="basis"></tbody></table></div>
+    <div class="kartu"><h3>Daftar kode gejala</h3><ul id="kode" class="dua"></ul></div>
+  </section>
+  <section id="tentang">
+    <h2>Tentang metode</h2>
+    <div class="kartu"><p>Certainty Factor (CF) menyatakan tingkat kepercayaan terhadap sebuah kesimpulan.</p>
+      <ul><li>CF gejala = CF pakar × CF pengguna</li><li>CF gabungan = CF lama + CF gejala × (1 − CF lama)</li></ul></div>
+    <h3>Pertanyaan umum</h3><div id="faq"></div>
+  </section>
+</main>
+<footer>MotorKu, proyek Pengantar Sistem Cerdas. Hasil berupa perkiraan, bukan pengganti pemeriksaan montir.</footer>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
